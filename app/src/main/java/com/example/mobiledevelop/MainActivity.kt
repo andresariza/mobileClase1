@@ -62,7 +62,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun MyApp() {
     Column(
@@ -139,8 +138,6 @@ fun MyApp() {
     }
 }
 
-
-@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun PantallaEjercicio() {
     Column(
@@ -176,7 +173,6 @@ fun PantallaEjercicio() {
     }
 }
 
-@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun PantallaEjercicio2() {
     Column(
@@ -288,7 +284,6 @@ fun PantallaEjercicio2() {
 
 
 @OptIn(ExperimentalMaterial3Api::class)
-@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun PantallaScaffold() {
     Scaffold(
@@ -386,4 +381,367 @@ fun BottonBar() {
         )
 
     }
+}
+
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Preview(showBackground = true, showSystemUi = true)
+@Composable
+fun Patalla1TallerFinalClase() {
+
+    Column(
+        modifier = Modifier
+            .padding(15.dp)
+            .fillMaxSize(),
+        verticalArrangement = Arrangement.SpaceBetween,
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(
+            text = "Encabezado",
+            modifier = Modifier
+                .padding(15.dp)
+                .background(Color.Cyan)
+                .padding(15.dp),
+            textAlign = TextAlign.Center
+        );
+
+        Row(
+            modifier = Modifier
+                .background(Color(0xFF88E788))
+                .padding(16.dp)
+                .fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(
+                text = "Item 1",
+                modifier = Modifier
+                    .padding(15.dp)
+                    .background(Color.Yellow)
+                    .padding(15.dp)
+                    .weight(1f),
+                textAlign = TextAlign.Center
+            );
+
+            Text(
+                text = "Item 2",
+                modifier = Modifier
+                    .padding(15.dp)
+                    .background(Color(0xFFFF8000))
+                    .padding(15.dp)
+                    .weight(1f),
+                textAlign = TextAlign.Center,
+            );
+
+            Text(
+                text = "Item 3",
+                modifier = Modifier
+                    .padding(15.dp)
+                    .background(Color(0xFF965DA8))
+                    .padding(15.dp)
+                    .weight(1f),
+                textAlign = TextAlign.Center,
+            );
+        }
+
+
+        Text(
+            text = "Pie de página",
+            modifier = Modifier
+                .padding(15.dp)
+                .background(Color(0xFFFFB5C0))
+                .padding(15.dp),
+            textAlign = TextAlign.Center
+        );
+    }
+
+}
+
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Preview(showBackground = true, showSystemUi = true)
+@Composable
+fun Patalla2TallerFinalClase() {
+
+
+    Scaffold() { innerPadding ->
+        Column(
+            modifier = Modifier.padding(innerPadding)
+        ) {
+            BoddyScreen2();
+        }
+    }
+
+}
+
+@Composable
+fun BoddyScreen2() {
+    Column(
+        modifier = Modifier.padding(16.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,) {
+
+
+        Image(
+            painter = painterResource(R.drawable.bodoque),
+            contentDescription = "Bodoque",
+            modifier = Modifier
+                .width(120.dp)
+                .height(120.dp)
+                .clip(CircleShape)
+
+        )
+
+
+        Text(
+            text = "Andres Ariza",
+            modifier = Modifier
+                .padding(0.dp, 24.dp, 0.dp, 0.dp),
+            fontWeight = FontWeight.Bold,
+            fontSize = 22.sp
+        );
+
+        Text(
+            text = "Ing de sistemas, lider tecnico, Desarrollador fullstak",
+            modifier = Modifier
+                .padding(0.dp, 24.dp, 0.dp, 8.dp),
+            fontSize = 16.sp,
+            textAlign = TextAlign.Center
+        );
+
+        Row(
+            modifier = Modifier
+                .padding(0.dp, 16.dp)
+                .fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+
+            Column(
+                modifier = Modifier.padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,) {
+
+                Text(
+                    text = "150",
+                    modifier = Modifier
+                        .padding(15.dp, 0.dp, 15.dp, 0.dp),
+                    textAlign = TextAlign.Center,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 20.sp
+                );
+                Text(
+                    text = "Item 1",
+                    modifier = Modifier
+                        .padding(15.dp),
+                    textAlign = TextAlign.Center
+                );
+
+            }
+            Column(
+                modifier = Modifier.padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,) {
+
+                Text(
+                    text = "2.3K",
+                    modifier = Modifier
+                        .padding(15.dp, 0.dp, 15.dp, 0.dp),
+                    textAlign = TextAlign.Center,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 20.sp
+                );
+                Text(
+                    text = "Followers",
+                    modifier = Modifier
+                        .padding(15.dp),
+                    textAlign = TextAlign.Center
+                );
+            }
+            Column(
+                modifier = Modifier.padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,) {
+
+                Text(
+                    text = "980",
+                    modifier = Modifier
+                        .padding(15.dp, 0.dp, 15.dp, 0.dp),
+                    textAlign = TextAlign.Center,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 20.sp
+                );
+                Text(
+                    text = "Likes",
+                    modifier = Modifier
+                        .padding(15.dp),
+                    textAlign = TextAlign.Center
+                );
+            }
+        }
+
+
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceAround
+        ) {
+            Button(onClick = {}) {
+                Text(
+                    "Seguir",
+                    modifier = Modifier.padding(16.dp, 0.dp)
+                )
+            }
+
+            Button(onClick = {}) {
+                Text(
+                    "Mensaje",
+                    modifier = Modifier.padding(16.dp, 0.dp)
+                )
+            }
+
+        }
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Column() {
+                Text(
+                    text = "Intereses",
+                    modifier = Modifier
+                        .padding(0.dp, 22.dp, 0.dp, 0.dp),
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 22.sp
+                );
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+
+                    Text(
+                        text = "Ciclismo",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .padding(16.dp)
+                            .clip(CircleShape),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                    Text(
+                        text = "Programacion",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .padding(16.dp)
+                            .clip(CircleShape),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                    Text(
+                        text = "Ux/Ui",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .padding(16.dp)
+                            .clip(CircleShape),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                }
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+
+                    Text(
+                        text = "Musica",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .clip(CircleShape)
+                            .padding(16.dp),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                    Text(
+                        text = "Viajes",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .padding(16.dp)
+                            .clip(CircleShape),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                    Text(
+                        text = "Comida",
+                        modifier = Modifier
+                            .background(Color.Gray)
+                            .padding(16.dp)
+                            .clip(CircleShape),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 16.sp
+                    );
+                }
+
+            }
+
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column() {
+                Text(
+                    text = "Proyectos Recientes",
+                    modifier = Modifier
+                        .padding(0.dp, 22.dp, 0.dp, 0.dp),
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 22.sp
+                );
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(Color.Gray),
+                    horizontalArrangement = Arrangement.Start
+                ) {
+
+                    Image(
+                        painter = painterResource(R.drawable.bodoque),
+                        contentDescription = "Bodoque",
+                        modifier = Modifier
+                            .width(200.dp)
+                            .height(200.dp)
+
+                    )
+
+                    Column() {
+
+                        Text(
+                            text = "App de Bodoque",
+                            modifier = Modifier
+                                .background(Color.Gray)
+                                .padding(16.dp)
+                                .clip(CircleShape),
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 16.sp
+                        );
+                        Text(
+                            text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In non nibh eu sapien ",
+                            modifier = Modifier
+                                .background(Color.Gray)
+                                .padding(16.dp)
+                                .clip(CircleShape),
+                            fontSize = 16.sp
+                        );
+
+                        Button(onClick = {}) {
+                            Text(
+                                "Ver mas",
+                                modifier = Modifier.padding(16.dp, 0.dp)
+                            )
+                        }
+                    }
+                }
+
+            }
+
+        }
+    }
+
 }
